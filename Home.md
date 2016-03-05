@@ -5,3 +5,17 @@
 ### Useful links
 * [JavaFX: Working with JavaFX UI Components](https://docs.oracle.com/javase/8/javafx/user-interface-tutorial/)
 * [JavaFX CSS Reference Guide](https://docs.oracle.com/javafx/2/api/javafx/scene/doc-files/cssref.html)
+* [Make portion of a text bold in a JavaFx Label or Text](http://stackoverflow.com/questions/12341672/make-portion-of-a-text-bold-in-a-javafx-label-or-text)
+
+##### Freemarker
+* [Template Author's Guide](http://freemarker.incubator.apache.org/docs/dgui.html)
+* [Template Language Reference](http://freemarker.incubator.apache.org/docs/ref.html)
+
+##### Style
+* [MediaWiki Living Styleguide](http://tools.wmflabs.org/styleguide/desktop/index.html)
+* [Category:Wikicons](https://commons.wikimedia.org/wiki/Category:Wikicons) / [Category:VisualEditor icons](https://commons.wikimedia.org/wiki/Category:VisualEditor_icons)
+
+##### Other
+* [Launch4j Executable Wrapper](https://sourceforge.net/projects/launch4j/)
+* [Java Excel API Tutorial](http://www.andykhan.com/jexcelapi/tutorial.html)
+* [BiffException while reading an excel sheet](http://stackoverflow.com/questions/5428794/biffexception-while-reading-an-excel-sheet)
