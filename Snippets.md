@@ -1,5 +1,7 @@
 #### User
+```
 <#if user ? has_content>[[User:${user?trim}|]]</#if>
+```
 
 #### List of categories
 ``` 
