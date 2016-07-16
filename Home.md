@@ -2,7 +2,17 @@
 
 ***
 
-`java -Duser.language=en -Duser.country=US -jar pattypan.jar`
+```
+java -Duser.language=en -Duser.country=US -jar pattypan.jar
+```
+
+Mac ([jar2app](https://github.com/Jorl17/jar2app))
+```
+cd pattypan
+sudo jar2app store/pattypan.jar -v 0.1.3 -i src/pattypan/resources/logo.icns -c "(c) 2016 Paweł Marynowski"
+```
+
+***
 
 ### Useful links
 * [JavaFX: Working with JavaFX UI Components](https://docs.oracle.com/javase/8/javafx/user-interface-tutorial/)
