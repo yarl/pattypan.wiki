@@ -12,3 +12,6 @@
 <#else>{{subst:unc}}
 </#if>
 ```
+
+#### Join cells
+A2&" - "&B2
